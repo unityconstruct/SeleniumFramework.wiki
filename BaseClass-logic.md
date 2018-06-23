@@ -9,7 +9,7 @@
 
    `public BaseClassPage(WebDriver driver){ `
 
-      `   BaseClassPage.driver = driver; //statically references driver now`
+      `BaseClassPage.driver = driver; //statically references driver now`
 
    `}`
 
