@@ -2,7 +2,6 @@
 
 
 `
-
 public class BaseClassPage{
    public static WebDriver driver; //makes driver static when constructor called
    
