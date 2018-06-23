@@ -1,6 +1,6 @@
 #Base Class logic
 
-`
+
 public class BaseClassPage{
    public static WebDriver driver; //makes driver static when constructor called
 
@@ -8,4 +8,4 @@ public class BaseClassPage{
    public BaseClassPage(WebDriver driver){ 
       BaseClassPage.driver = driver; //statically references driver now
 }
-`
+
