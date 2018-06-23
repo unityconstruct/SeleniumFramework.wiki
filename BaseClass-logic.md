@@ -1,5 +1,5 @@
 #Base Class logic
-[Selenium Framework Walkthrough Pages](https://unityconstruct.org/uc/node/331)
+* [Selenium Framework Walkthrough Pages](https://unityconstruct.org/uc/node/331)
 
 `public class BaseClassPage{`
    `public static WebDriver driver; //makes driver static when constructor called`
